@@ -722,6 +722,9 @@ There is also a [CLI](https://docs.scrapebadger.com/cli/overview?utm_source=gith
 
 - [Amazon Scraper API](https://github.com/scrape-badger/amazon-scraper-api): Products, search, offers, reviews, bestsellers, deals and sellers on 20 marketplaces
 - [Walmart Scraper API](https://github.com/scrape-badger/walmart-scraper): Search, product pages, prices, reviews, sellers, deals and stores on walmart.com
+- [Etsy Scraper API](https://github.com/scrape-badger/etsy-scraper): Search, listings, shops, reviews, categories and suggestions
+- [Vinted Scraper API](https://github.com/scrape-badger/vinted-scraper): Search by text or photo, items, sellers, brands and reference data on 27 markets
+- [E-commerce Scraper API](https://github.com/scrape-badger/ecommerce-scraper-api): Every marketplace we cover, with one example repo per marketplace
 
 ## Learn more
 
