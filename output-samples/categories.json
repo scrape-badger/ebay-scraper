@@ -1,0 +1,144 @@
+{
+  "categories": [
+    {
+      "name": "Antiques",
+      "category_id": "20081",
+      "parent": null
+    },
+    {
+      "name": "Art",
+      "category_id": "550",
+      "parent": null
+    },
+    {
+      "name": "Baby",
+      "category_id": "2984",
+      "parent": null
+    },
+    {
+      "name": "Books & Magazines",
+      "category_id": "267",
+      "parent": null
+    },
+    {
+      "name": "Business & Industrial",
+      "category_id": "12576",
+      "parent": null
+    },
+    {
+      "name": "Cameras & Photo",
+      "category_id": "625",
+      "parent": null
+    },
+    {
+      "name": "Cell Phones & Accessories",
+      "category_id": "15032",
+      "parent": null
+    },
+    {
+      "name": "Clothing, Shoes & Accessories",
+      "category_id": "11450",
+      "parent": null
+    },
+    {
+      "name": "Coins & Paper Money",
+      "category_id": "11116",
+      "parent": null
+    },
+    {
+      "name": "Collectibles",
+      "category_id": "1",
+      "parent": null
+    },
+    {
+      "name": "Computers/Tablets & Networking",
+      "category_id": "58058",
+      "parent": null
+    },
+    {
+      "name": "Consumer Electronics",
+      "category_id": "293",
+      "parent": null
+    },
+    {
+      "name": "Crafts",
+      "category_id": "14339",
+      "parent": null
+    },
+    {
+      "name": "Dolls & Bears",
+      "category_id": "237",
+      "parent": null
+    },
+    {
+      "name": "Health & Beauty",
+      "category_id": "26395",
+      "parent": null
+    },
+    {
+      "name": "Home & Garden",
+      "category_id": "11700",
+      "parent": null
+    },
+    {
+      "name": "Jewelry & Watches",
+      "category_id": "281",
+      "parent": null
+    },
+    {
+      "name": "Movies & TV",
+      "category_id": "11232",
+      "parent": null
+    },
+    {
+      "name": "Music",
+      "category_id": "11233",
+      "parent": null
+    },
+    {
+      "name": "Musical Instruments & Gear",
+      "category_id": "619",
+      "parent": null
+    },
+    {
+      "name": "Pet Supplies",
+      "category_id": "1281",
+      "parent": null
+    },
+    {
+      "name": "Pottery & Glass",
+      "category_id": "870",
+      "parent": null
+    },
+    {
+      "name": "Sporting Goods",
+      "category_id": "888",
+      "parent": null
+    },
+    {
+      "name": "Sports Mem, Cards & Fan Shop",
+      "category_id": "64482",
+      "parent": null
+    },
+    {
+      "name": "Stamps",
+      "category_id": "260",
+      "parent": null
+    },
+    {
+      "name": "Toys & Hobbies",
+      "category_id": "220",
+      "parent": null
+    },
+    {
+      "name": "Video Games & Consoles",
+      "category_id": "1249",
+      "parent": null
+    },
+    {
+      "name": "eBay Motors",
+      "category_id": "6000",
+      "parent": null
+    }
+  ]
+}

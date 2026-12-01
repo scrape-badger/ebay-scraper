@@ -1,0 +1,242 @@
+{
+  "domain": "com",
+  "item": {
+    "item_id": "227309266026",
+    "product_id": "14040988378",
+    "legacy_item_id": null,
+    "title": "Nintendo Switch V1 - Handheld Console System - Excellent - Unpatched Original",
+    "subtitle": null,
+    "url": "https://www.ebay.com/itm/227309266026",
+    "condition": "Used",
+    "condition_id": null,
+    "condition_description": null,
+    "price": {
+      "value": 284.99,
+      "currency": "USD",
+      "symbol": null,
+      "raw": "284.99"
+    },
+    "original_price": {
+      "value": 329.99,
+      "currency": "USD",
+      "symbol": null,
+      "raw": "329.99"
+    },
+    "discount_percent": 13.6,
+    "currency": "USD",
+    "availability": "InStock",
+    "quantity_available": 4,
+    "quantity_sold": 1,
+    "watchers": 30,
+    "buying_format": "Buy It Now",
+    "is_auction": false,
+    "bids": null,
+    "current_bid": null,
+    "time_left": null,
+    "is_ended": false,
+    "is_sold": false,
+    "end_time_utc": null,
+    "end_time_at": null,
+    "buy_it_now_price": {
+      "value": 284.99,
+      "currency": "USD",
+      "symbol": null,
+      "raw": "284.99"
+    },
+    "best_offer_enabled": true,
+    "best_offer_accepted": false,
+    "brand": "Nintendo",
+    "mpn": "115461",
+    "model": "Nintendo Switch",
+    "color": "Black",
+    "gtin": null,
+    "main_image": "https://i.ebayimg.com/images/g/RhoAAeSweFVp3n~o/s-l1600.jpg",
+    "images": [
+      {
+        "url": "https://i.ebayimg.com/images/g/RhoAAeSweFVp3n~o/s-l1600.jpg",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/jekAAeSwe5tp3n~o/s-l1600.jpg",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/k1EAAeSwnxZp3n~o/s-l1600.png",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/APYAAeSwaZBp3n~o/s-l1600.png",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/dNkAAeSwCrJp3n-d/s-l1600.jpg",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "url": "https://i.ebayimg.com/thumbs/images/g/RhoAAeSweFVp3n~o/s-l500.jpg",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/RhoAAeSweFVp3n~o/s-l1600.webp",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/RhoAAeSweFVp3n~o/s-l140.webp",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/jekAAeSwe5tp3n~o/s-l140.webp",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/k1EAAeSwnxZp3n~o/s-l140.webp",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/APYAAeSwaZBp3n~o/s-l140.webp",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/dNkAAeSwCrJp3n-d/s-l140.webp",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/cpsAAeSwxahp3n-h/s-l140.webp",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/bMwAAeSwFO1p3n-~/s-l140.webp",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/iuQAAeSwmmlp3n~D/s-l140.webp",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/RhoAAeSweFVp3n~o/s-l500.webp",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/jekAAeSwe5tp3n~o/s-l500.webp",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/k1EAAeSwnxZp3n~o/s-l500.webp",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/APYAAeSwaZBp3n~o/s-l500.webp",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/dNkAAeSwCrJp3n-d/s-l500.webp",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/cpsAAeSwxahp3n-h/s-l500.webp",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/bMwAAeSwFO1p3n-~/s-l500.webp",
+        "width": null,
+        "height": null
+      },
+      {
+        "url": "https://i.ebayimg.com/images/g/iuQAAeSwmmlp3n~D/s-l500.webp",
+        "width": null,
+        "height": null
+      }
+    ],
+    "images_count": 23,
+    "description": "Nintendo Switch Console 100% Tested & Fully Functional Excellent Condition V1 Unpatched Model Please use the drop-down menu and choose the Joy-Con Color Package usually arrives within 3-5 business days after payment is process much earlier than the eBay's estimated arrival day. Our devices are acquired in recent trade in deals and fully tested and cleaned. Ready to be used. Everything works perfectly. Sterilized and clean We offer a 30 day warranty on this item. Comes with all the essential accessories listed below: Package Includes: Nintendo Switch Console Joy-Cons AC Wall Charger Docking Station (Used Cond) HDMI Cable Joy-Con Straps Joy-Con Holder Customer Service : The item will be shipped out within 24 hours of payment (excluding weekends and holidays). Please allow us 24 hours for any inquiries through emails or messages. Shipping Address : In an effort to protect our customers from fraudulent orders we only ship to confirmed addresses . Please make sure your address is correct prior to placing your order. (Recipient name and address must matched on both eBay and PayPal) We cannot make changes after your order has been placed. No forwarding services, hotels, motels or any unconfirmed addresses. No exceptions. We offer a 30 day money back Guarantee. If you have any issues, please contact us using the eBay system and choose \"Others\" as the topic. We will provide you with the return information. 100% Satisfaction Guarantee Thank you for visiting our listing",
+    "seller_notes": "“Fully functional in Excellent Condition. Our devices are professionally tested and cleaned to the highest standards. Charger is included as well. Warranty included as well. These are V1 Unpatched Models.”",
+    "item_specifics": {
+      "Condition": "Used",
+      "Seller Notes": "“Fully functional in Excellent Condition. Our devices are professionally tested and cleaned to the highest standards. Charger is included as well. Warranty included as well. These are V1 Unpatched Models.”",
+      "Platform": "Nintendo Switch",
+      "Color": "Black",
+      "MPN": "115461",
+      "Brand": "Nintendo",
+      "Type": "Handheld System",
+      "Region Code": "NTSC-U/C (US/Canada)",
+      "Model": "Nintendo Switch",
+      "Connectivity": "HDMI",
+      "Features": "Wi-Fi Capability",
+      "Charger Included": "Yes",
+      "Storage Capacity": "32 GB",
+      "Country of Origin": "Japan",
+      "Resolution": "720p (HD)",
+      "Year Manufactured": "2017"
+    },
+    "categories": [
+      "Electronics",
+      "Video Games & Consoles",
+      "Video Game Consoles"
+    ],
+    "category_id": null,
+    "shipping_options": [
+      {
+        "cost": {
+          "value": 14.99,
+          "currency": "USD",
+          "symbol": null,
+          "raw": "14.99"
+        },
+        "is_free": false,
+        "service": null,
+        "destination_country": "USA",
+        "delivery_estimate": null
+      }
+    ],
+    "shipping_cost": {
+      "value": 14.99,
+      "currency": "USD",
+      "symbol": null,
+      "raw": "14.99"
+    },
+    "free_shipping": false,
+    "item_location": "Brooklyn, New York, United States",
+    "ships_to": [],
+    "returns": {
+      "accepted": false,
+      "period": null,
+      "cost_paid_by": null,
+      "raw": "Seller does not accept returns.See details- for more information about returns"
+    },
+    "seller": {
+      "username": "cocosprinkles",
+      "url": "https://www.ebay.com/str/cocosmartphones?_trksid=p4429486.m3561.l161211",
+      "feedback_score": 42991,
+      "feedback_percent": 99.8,
+      "store_name": "The Coco Store",
+      "store_url": "https://www.ebay.com/str/cocosmartphones?_trksid=p4429486.m3561.l161211"
+    },
+    "rating": null,
+    "ratings_total": null,
+    "date_modified_utc": 1795111844.0,
+    "date_modified_at": "2026-11-19T18:10:44Z",
+    "scraped_utc": 1796152362.809505,
+    "scraped_at": "2026-12-01T19:12:42.809505Z"
+  }
+}
