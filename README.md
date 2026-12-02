@@ -262,7 +262,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/item.mjs) · [cURL](examples/curl/item.sh) · [Output sample](output-samples/item.json) (8 KB)
+[Node.js](examples/nodejs/item.mjs) · [cURL](examples/curl/item.sh) · [Output sample](output-samples/item.json) (17 KB)
 
 ### Get item reviews
 
@@ -447,7 +447,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/category-items.mjs) · [cURL](examples/curl/category-items.sh) · [Output sample](output-samples/category-items.json) (77 KB)
+[Node.js](examples/nodejs/category-items.mjs) · [cURL](examples/curl/category-items.sh) · [Output sample](output-samples/category-items.json) (80 KB)
 
 ### Get keyword suggestions
 
@@ -546,58 +546,58 @@ A real response from `GET /v1/ebay/search`, trimmed to the first items of each l
   "results": [
     {
       "position": 1,
-      "item_id": "326385661655",
-      "product_id": "20062769676",
-      "title": "Apple iPhone 15 (Great Condition) for (Unlocked, AT&T, T-Mobile, Verizon)",
-      "url": "https://www.ebay.com/itm/326385661655",
-      "image": "https://i.ebayimg.com/images/g/PqEAAeSwDGVpjOR2/s-l500.webp",
+      "item_id": "365824501458",
+      "product_id": null,
+      "title": "Apple iPhone 15 Pro 128GB Unlocked - Very Good",
+      "url": "https://www.ebay.com/itm/365824501458?_skw=iphone+15+pro&epid=5062777530&hash=item552cd6e6d2:g:M9IAAOSw2LdmetK4",
+      "image": "https://i.ebayimg.com/images/g/M9IAAOSw2LdmetK4/s-l225.jpg",
       "price": {
-        "value": 359.99,
+        "value": 429.95,
         "currency": "USD",
-        "symbol": "$",
-        "raw": "$359.99"
+        "symbol": null,
+        "raw": "$429.95"
       },
       "original_price": {
-        "value": 529.99,
+        "value": 999.0,
         "currency": "USD",
-        "symbol": "$",
-        "raw": "$529.99"
+        "symbol": null,
+        "raw": "$999.00"
       },
-      "discount_percent": 32.1,
+      "discount_percent": 57.0,
       "currency": "USD",
-      "condition": "Apple iPhone 15",
-      "brand": "Pre-Owned",
+      "condition": "Very Good - Refurbished",
+      "brand": null,
       "buying_format": "Buy It Now",
       "is_auction": false,
       "bids": null,
       "current_bid": null,
       "time_left": null,
-      "shipping": "+$9.99 delivery",
-      "shipping_cost": {
-        "value": 9.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "+$9.99 delivery"
-      },
+      "shipping": null,
+      "shipping_cost": null,
       "free_shipping": null,
-      "location": "United States",
+      "location": "Located in United States",
       "returns": null,
       "sold_count": null,
       "sold_date": null,
       "sold_date_at": null,
       "ended_at": null,
       "watchers": null,
-      "coupon": "From $341.99 with coupon",
-      "rating": 5.0,
-      "ratings_total": 2,
-      "seller_name": "cocosprinkles",
-      "seller_feedback_percent": 99.8,
-      "seller_feedback_score": 42900,
+      "coupon": null,
+      "rating": null,
+      "ratings_total": null,
+      "seller_name": "bidallies",
+      "seller_feedback_percent": 99.4,
+      "seller_feedback_score": 373267,
       "program_badge": null,
       "is_sponsored": null,
-      "exact_match": null
+      "exact_match": true
     }
   ],
+  "facets": {
+    "Buying Format": [
+      "All Listings"
+    ],
+    "Condition": [
   …
 ```
 
