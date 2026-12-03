@@ -21,6 +21,7 @@ An eBay scraper collects public data from eBay, such as listing titles, prices, 
 ## Contents
 
 - [Quick start](#quick-start)
+- [Free CLI tool: eBay sold prices to CSV](#free-cli-tool-ebay-sold-prices-to-csv)
 - [Endpoints](#endpoints)
 - [Common parameters](#common-parameters)
 - [Examples by endpoint](#examples-by-endpoint)
@@ -107,6 +108,72 @@ console.log(JSON.stringify(await response.json(), null, 2));
 ```
 
 Every endpoint below has the same three versions in [`examples/`](examples/), and the real response it returned is in [`output-samples/`](output-samples/).
+
+## Free CLI tool: eBay sold prices to CSV
+
+`scrape.py` pulls eBay sold listings (or active ones) into a spreadsheet and prints the lowest, median, average and highest price, so you can price an item from what it really sold for. One row per listing with the price, condition, format, shipping, sold date, seller and link.
+
+```bash
+git clone https://github.com/scrape-badger/ebay-scraper.git
+cd ebay-scraper
+pip install -r requirements.txt
+export SCRAPEBADGER_API_KEY="your_api_key"
+python scrape.py "iphone 15 pro 256gb" --sold --out sold.csv
+```
+
+More ways to run it:
+
+- `python scrape.py "lego 75313" --sold --condition new --domain co.uk`: what a new LEGO AT-AT sold for on ebay.co.uk
+- `python scrape.py "nintendo switch oled" --sort-by price_low_to_high --per-page 120 --out listings.csv`: the cheapest active listings right now
+
+A real run, `python scrape.py "iphone 15 pro 256gb" --sold --out cli-sold.csv`, saved 60 rows ([full CSV](output-samples/cli-sold.csv)). The first 5:
+
+| title | price | condition | sold_date | seller_name |
+|---|---|---|---|---|
+| Apple iPhone 15 Pro 256GB -Unlocked Black Tita… | 449.0 | Pre-Owned | 2026-12-02 | billto_99 |
+| Apple iPhone 15 Pro Max - 256GB - AT&T Locked… | 217.0 | Parts Only | 2026-12-02 | zechhat88 |
+| Apple iPhone 15 Pro 256GB Unlocked Blue Slate… | 465.0 | Pre-Owned | 2026-12-02 | kac461 |
+| Apple iPhone 15 Pro Max 256GB Natural Titanium… | 550.0 | Parts Only | 2026-12-02 | ptur_7620 |
+| Apple iPhone 15 Pro Max- 256GB - White Titaniu… | 449.99 | Pre-Owned | 2026-12-02 | jbsportz83 |
+
+Each page of listings is one request. One request costs 8 credits. Failed requests are not billed, and `--out file.json` saves JSON instead of CSV.
+
+<details>
+<summary>All options (<code>python scrape.py --help</code>)</summary>
+
+```text
+usage: scrape.py [-h] [--sold] [--pages PAGES] [--per-page {60,120,240}] [--domain DOMAIN]
+                 [--condition {new,open_box,refurbished,used,for_parts}]
+                 [--sort-by {best_match,ending_soonest,newly_listed,price_low_to_high,price_high_to_low}]
+                 [--min-price MIN_PRICE] [--max-price MAX_PRICE] [--out OUT]
+                 query
+
+eBay sold or active listings to CSV or JSON, with a price summary.
+
+positional arguments:
+  query                 what to search for, e.g. "iphone 15 pro 256gb"
+
+options:
+  -h, --help            show this help message and exit
+  --sold                sold listings instead of active ones
+  --pages PAGES         pages of listings to fetch (default 1)
+  --per-page {60,120,240}
+                        listings per page
+  --domain DOMAIN       eBay site: com, co.uk, de, fr, it, es, ca, com.au...
+  --condition {new,open_box,refurbished,used,for_parts}
+                        only this condition
+  --sort-by {best_match,ending_soonest,newly_listed,price_low_to_high,price_high_to_low}
+                        sort order (default best_match)
+  --min-price MIN_PRICE
+                        lowest price
+  --max-price MAX_PRICE
+                        highest price
+  --out OUT             output file, .csv or .json (default listings.csv)
+
+Example: python scrape.py "iphone 15 pro 256gb" --sold --out sold.csv
+```
+
+</details>
 
 ## Endpoints
 
