@@ -158,8 +158,7 @@ def main() -> int:
     api_key = os.environ.get("SCRAPEBADGER_API_KEY")
     if not api_key:
         print(
-            "Set SCRAPEBADGER_API_KEY first. Get a free key (1,000 credits, no card) at "
-            "https://scrapebadger.com/auth/signup?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=ebay-scraper",
+            "Set SCRAPEBADGER_API_KEY first. Get a free key (1,000 credits, no card) at https://scrapebadger.com/auth/signup?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=ebay-scraper",
             file=sys.stderr,
         )
         return 2
